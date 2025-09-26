@@ -70,10 +70,14 @@ O token de autenticação JWT é gerenciado pela AuthContext e armazenado localm
 
 ## Imagens:
 
-![Home](./images/home)
+Home
+<img src="./images/home" alt="Tela inicial do aplicativo" width="300px" />
 
-![Imagem](./images/imagem)
+Tela de análise por imagem
+<img src="./images/imagem" alt="Tela de análise por imagem" width="300px" />
 
-![Audio](./images/audio)
+Tela de gravação de áudio
+<img src="./images/audio" alt="Tela de gravação de áudio" width="300px" />
 
-![Refeição](./images/home)
+Detalhes da refeição processada
+<img src="./images/refeicao" alt="Detalhes da refeição processada" width="300px" />
